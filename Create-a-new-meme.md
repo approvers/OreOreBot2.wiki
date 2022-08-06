@@ -1,6 +1,6 @@
 ここでは新しいmemeを追加する手順を記載します。
 
-### 1. `src/service/command/meme` 配下にtsファイルを作成し、memeの処理を書く
+**1. `src/service/command/meme` 配下にtsファイルを作成し、memeの処理を書く**
 
 ```ts
 import type { MemeTemplate } from '../../../model/meme-template.js';
